@@ -4,4 +4,4 @@
 
 [![torvalds' GitHub stats](https://gitshine.com/card/torvalds)](https://gitshine.com/stats/torvalds)
 
-[![torvalds' GitHub stats](https://gitshine.com/card/torvalds?layout=sky)](https://gitshine.com/stats/torvalds)
+[![viperwraith47's GitHub stats](https://gitshine.com/card/viperwraith47?layout=sky)](https://gitshine.com/stats/viperwraith47)
