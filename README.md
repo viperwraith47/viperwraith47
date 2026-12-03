@@ -3,3 +3,5 @@
 [![Quote of the day](https://gitshine.com/quote)](https://gitshine.com/widgets)
 
 [![torvalds' GitHub stats](https://gitshine.com/card/torvalds)](https://gitshine.com/stats/torvalds)
+
+[![torvalds' GitHub stats](https://gitshine.com/card/torvalds?layout=sky)](https://gitshine.com/stats/torvalds)
