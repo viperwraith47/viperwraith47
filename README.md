@@ -1,6 +1,6 @@
 [![Typing header](https://gitshine.com/typing?lines=Hi+there+%F0%9F%91%8B&style=hero)](https://gitshine.com/widgets)
 
-[![Quote of the day](https://gitshine.com/quote)](https://gitshine.com/widgets)
+[![“A man who has not hit his Claude limit by noon has wasted his morning” Maxus Claudelius](https://gitshine.com/quote)](https://gitshine.com/widgets)
 
 [![torvalds' GitHub stats](https://gitshine.com/card/torvalds)](https://gitshine.com/stats/torvalds)
 
